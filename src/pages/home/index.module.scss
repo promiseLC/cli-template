@@ -1,0 +1,19 @@
+/* 时尚简约 Home 布局 - 色差间隔分块 */
+
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 400px;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-size: var(--font-size-16);
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
+  margin: 24px;
+}
